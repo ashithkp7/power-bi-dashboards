@@ -21,7 +21,7 @@ The operations and compliance teams needed a centralized way to monitor loan per
 ### 1. Co-Lending Dashboard
 Tracks disbursed loan amounts by financial year, branch, and mode of transaction, and shows the co-lending share split between banking partners.
 
-![Co-Lending Dashboard](images/co-lending-dashboard.jpg)
+![Co-Lending Dashboard](loan-operations-dashboards/Co_lending_dashboard.jpg)
 
 **Key Insight:** Disbursement volume showed a sharp upward trend year-over-year, with a small set of branches driving a disproportionate share of total disbursement.
 
@@ -30,7 +30,7 @@ Tracks disbursed loan amounts by financial year, branch, and mode of transaction
 ### 2. Audit Irregularity Dashboard
 Flags and quantifies irregularities identified during audits across states, tracking total irregularity amount, pending resubmissions, and pending audit confirmations over time.
 
-![Audit Irregularity Dashboard](images/audit-irregularity-dashboard.jpg)
+![Audit Irregularity Dashboard](loan-operations-dashboards/audit_irregularity_dashboard.jpg)
 
 **Key Insight:** A small number of states accounted for the majority of flagged irregularities, helping the compliance team prioritize follow-up efforts.
 
@@ -39,7 +39,7 @@ Flags and quantifies irregularities identified during audits across states, trac
 ### 3. Gold Loan Product Analysis Dashboard
 Analyzes outstanding gold loan amounts by financial year, scheme, and state, alongside weight-based metrics (gross weight, net weight, eligible weight).
 
-![Gold Loan Product Analysis Dashboard](images/gold-loan-dashboard.jpg)
+![Gold Loan Product Analysis Dashboard](loan-operations-dashboards/Gold_loan_product_dashboard.jpg)
 
 **Key Insight:** Outstanding balances scaled significantly in recent financial years, with a few loan schemes contributing the bulk of total outstanding value.
 
@@ -48,14 +48,14 @@ Analyzes outstanding gold loan amounts by financial year, scheme, and state, alo
 ### 4. Balance Confirmation Dashboard (v1)
 Tracks disbursed amounts, bank share, and loan status (disbursed/closed) across states and financial years, supporting balance confirmation reconciliation with banking partners.
 
-![Balance Confirmation Dashboard v1](images/balance-confirmation-v1.jpg)
+![Balance Confirmation Dashboard v1](loan-operations-dashboards/Balance_confirmation_v1.jpg)
 
 ---
 
 ### 5. Balance Confirmation Dashboard (v2)
 A refined iteration of the balance confirmation view, adding Total POS (Principal Outstanding) and TOS tracking, account status breakdown (closed vs. live), and sanction limit summaries.
 
-![Balance Confirmation Dashboard v2](images/balance-confirmation-v2.jpg)
+![Balance Confirmation Dashboard v2](loan-operations-dashboards/Balance_confirmation_v2.jpg)
 
 **Key Insight:** Iterating on the original design to separate POS/TOS tracking made it easier for the finance team to reconcile live vs. closed accounts at a glance.
 
@@ -64,14 +64,14 @@ A refined iteration of the balance confirmation view, adding Total POS (Principa
 ### 6. Other Loan Product Analysis Dashboard
 Extends product analysis beyond gold loans — tracking outstanding amounts by region, interest and charges breakdown, and loan amount by product line across a multi-year historical window.
 
-![Other Loan Product Analysis Dashboard](images/other-loan-product-dashboard.jpg)
+![Other Loan Product Analysis Dashboard](loan-operations-dashboards/Other_loan_dashboard.jpg)
 
 ---
 
 ### 7. Compliance Status Tracking Dashboard
 Monitors KYC compliance status — pending vs. received — by branch and by number of days since disbursement, helping the team identify bottlenecks in compliance completion.
 
-![Compliance Status Tracking Dashboard](images/compliance-status-tracking.jpg)
+![Compliance Status Tracking Dashboard](loan-operations-dashboards/CKYC_status_tracking_dashboard.jpg)
 
 **Key Insight:** Identified specific branches with consistently high pending-compliance counts, which informed a targeted follow-up process to speed up closure.
 
