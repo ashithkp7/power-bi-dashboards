@@ -21,7 +21,7 @@ The operations and compliance teams needed a centralized way to monitor loan per
 ### 1. Co-Lending Dashboard
 Tracks disbursed loan amounts by financial year, branch, and mode of transaction, and shows the co-lending share split between banking partners.
 
-![Co-Lending Dashboard](loan-operations-dashboards/Co_lending_dashboard.jpg)
+![Co-Lending Dashboard](Co_lending_dashboard.jpg)
 
 **Key Insight:** Disbursement volume showed a sharp upward trend year-over-year, with a small set of branches driving a disproportionate share of total disbursement.
 
