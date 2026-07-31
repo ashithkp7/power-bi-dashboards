@@ -10,7 +10,7 @@ A personal Power BI practice project built to explore real-time API data integra
 - Tracks Air Quality Index (AQI) using both GB DEFRA and US EPA index scales, broken down by pollutant (PM10, PM2.5, SO2, O3, CO, NO2)
 - Displays sunrise/sunset times and a day-by-day chance-of-rain breakdown
 
-![Weather Dashboard](images/weather_dashboard.jpg)
+![Weather Dashboard](Weather_monitor_dashboard.png)
 
 ## Tools & Techniques
 - Power BI Desktop
